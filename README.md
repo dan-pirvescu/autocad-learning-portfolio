@@ -2,13 +2,9 @@
 
 Introductory AutoCAD Web learning projects and technical drawing exercises.
 
-## Drawing Preview
+## Project 01 - AutoCAD Basics
 
 ![AutoCAD Basics](01_AutoCAD_Basics.png)
-
-## Project: AutoCAD Basics
-
-This project was created in AutoCAD Web as part of introductory CAD learning.
 
 ### Content
 
@@ -18,20 +14,11 @@ This project was created in AutoCAD Web as part of introductory CAD learning.
 - Text annotations
 - Basic dimensions
 
-### Skills Practised
-
-- 2D drafting
-- Shape creation
-- Object editing
-- Copy and move operations
-- Text annotation
-- Basic dimensioning
-
 ### Files
 
 - 01_AutoCAD_Basics.dwg
 - 01_AutoCAD_Basics.png
 
-### Notes
+## About
 
-This project documents my first practical experience using AutoCAD Web and focuses on fundamental drafting concepts.
+This repository documents my AutoCAD learning journey through a series of practical drafting exercises.
