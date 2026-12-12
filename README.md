@@ -27,7 +27,7 @@ This repository documents my AutoCAD learning journey through a series of practi
 
 ### Preview
 
-02_Basic_Technical_Drawing.png
+![Project 02 Preview](02_Basic_Technical_Drawing.png)
 
 ### Description
 
